@@ -24,3 +24,4 @@ server_header="Server: MS Lync";
 ```
 modparam("topoh", "mask_key", "Omid key")
 ```
+![Hide server name in SIP reply ](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/01_Kamailio_tips_hide_severname.png?raw=true)
