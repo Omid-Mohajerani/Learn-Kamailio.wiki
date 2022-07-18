@@ -4,4 +4,5 @@
 ## Requests
 * SIP requests are distinguished by having a Request-Line for a start line.
 * A Request-Line contains a method name, a Request-URI, and the protocol version separated by a single space (SP) character.
+
 ![](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/SIPMESSAGES_01.png?raw=true)
