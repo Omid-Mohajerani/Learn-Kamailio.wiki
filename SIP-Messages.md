@@ -1,8 +1,13 @@
 * A SIP message is either a request from a client to a server or a response from a server to a client.
 * Both types of messages consist of a start-line, one or more header fields, an empty line indicating the end of the header fields, and and an optional message body.
 ![](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/SIPMESSAGES_00.png?raw=true)
-## Requests
+## Requests:
 * SIP requests are distinguished by having a Request-Line for a start line.
 * A Request-Line contains a method name, a Request-URI, and the protocol version separated by a single space (SP) character.
 
 ![](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/SIPMESSAGES_01.png?raw=true)
+
+### Request-URI: 
+* The Request-URI is a SIP or SIPS URI as described in [Section 19.1](https://datatracker.ietf.org/doc/html/rfc3261#section-19.1) or a general URI ([RFC 2396](https://datatracker.ietf.org/doc/html/rfc2396) [[5](https://datatracker.ietf.org/doc/html/rfc3261#ref-5)]).
+* It indicates the user or service to which this request is being addressed.
+* The Request-URI MUST NOT contain unescaped spaces or control characters and MUST NOT be enclosed in "<>".
