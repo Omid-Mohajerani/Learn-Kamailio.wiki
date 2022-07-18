@@ -11,3 +11,8 @@
 * The Request-URI is a SIP or SIPS URI as described in [Section 19.1](https://datatracker.ietf.org/doc/html/rfc3261#section-19.1) or a general URI ([RFC 2396](https://datatracker.ietf.org/doc/html/rfc2396) [[5](https://datatracker.ietf.org/doc/html/rfc3261#ref-5)]).
 * It indicates the user or service to which this request is being addressed.
 * The Request-URI MUST NOT contain unescaped spaces or control characters and MUST NOT be enclosed in "<>".
+
+### SIP-Version: 
+* Both request and response messages include the version of SIP in use and follow.
+* To be compliant with this specification, applications sending SIP messages MUST include a SIP-Version of "SIP/2.0".
+* The SIP-Version string is case-insensitive, but implementations MUST send upper-case.
