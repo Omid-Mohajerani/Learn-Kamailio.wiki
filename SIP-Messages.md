@@ -1,6 +1,9 @@
 * A SIP message is either a request from a client to a server or a response from a server to a client.
 * Both types of messages consist of a start-line, one or more header fields, an empty line indicating the end of the header fields, and and an optional message body.
 ![](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/SIPMESSAGES_00.png?raw=true)
+
+***
+
 ## Requests:
 * SIP requests are distinguished by having a Request-Line for a start line.
 * A Request-Line contains a method name, a Request-URI, and the protocol version separated by a single space (SP) character.
@@ -16,3 +19,10 @@
 * Both request and response messages include the version of SIP in use and follow.
 * To be compliant with this specification, applications sending SIP messages MUST include a SIP-Version of "SIP/2.0".
 * The SIP-Version string is case-insensitive, but implementations MUST send upper-case.
+***
+## Responses:
+* SIP responses are distinguished from requests by having a Status-Line as their start line.  
+* A Status-Line consists of the protocol version followed by a numeric Status-Code and its associated textual phrase, with each element separated by a single SP character.
+![](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/SIPMESSAGES_02.png?raw=true)
+
+
