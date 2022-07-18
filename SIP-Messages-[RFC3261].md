@@ -22,7 +22,8 @@ Reference : https://datatracker.ietf.org/doc/html/rfc3261
 * To be compliant with this specification, applications sending SIP messages MUST include a SIP-Version of "SIP/2.0".
 * The SIP-Version string is case-insensitive, but implementations MUST send upper-case.
 
-Method: This specification defines six methods: 
+## Method: 
+This specification defines six methods: 
 * REGISTER for registering contact information 
 * INVITE, ACK, and CANCEL for setting up sessions 
 * BYE for terminating sessions 
