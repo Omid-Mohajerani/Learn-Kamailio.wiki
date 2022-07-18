@@ -30,9 +30,9 @@
 * The Status-Code is intended for use by automata, whereas the Reason-Phrase is intended for the human user.  
 * A client is not required to examine or display the Reason-Phrase.
 
-The first digit of the Status-Code defines the class of response.
-The last two digits do not have any categorization role.  
-For this reason, any response with a status code between 100 and 199 is referred to as a "1xx response", any response with a status code between 200 and 299 as a "2xx response", and so on.  SIP/2.0 allows six values for the first digit:
+* The first digit of the Status-Code defines the class of response.
+* The last two digits do not have any categorization role.  
+* For this reason, any response with a status code between 100 and 199 is referred to as a "1xx response", any response with a status code between 200 and 299 as a "2xx response", and so on.  SIP/2.0 allows six values for the first digit:
 
 
 
