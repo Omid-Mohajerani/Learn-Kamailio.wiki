@@ -61,3 +61,14 @@ To enable use of MySQL server backend, user authentication and persistent user l
 #!define WITH_AUTH
 #!define WITH_USRLOCDB
 ```
+
+***
+To create the database structure needed by Kamailio, run:
+
+```
+kamdbctl create
+```
+If you changed the value of DBRWPW in kamctlrc, you must update the value of DBURL define inside kamailio.cfg.
+```
+#!define DBURL "mysql://kamailio:_NEW_DBRWPW_@localhost/kamailio"
+```
