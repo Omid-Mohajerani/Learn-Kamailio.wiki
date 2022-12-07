@@ -23,3 +23,16 @@ For example to install kamailio websocket:
 ```
 apt install kamailio-websocket-modules
 ```
+Configuration files are located in /etc/kamailio/ folder.
+
+```
+vim /etc/kamailio/kamctlrc
+```
+Change DB Engine to MYSQL
+```
+ DBENGINE=MYSQL
+```
+Set DB Password 
+```
+ DBRWPW="kamailiorw"
+```
