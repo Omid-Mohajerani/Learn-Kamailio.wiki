@@ -44,3 +44,16 @@ Set DB Password
 ```
  DBRWPW="kamailiorw"
 ```
+
+***
+```
+vim /etc/kamailio/kamailio.cfg
+```
+
+To enable use of MySQL server backend, user authentication and persistent user location, add after the first line:
+
+```
+#!define WITH_MYSQL
+#!define WITH_AUTH
+#!define WITH_USRLOCDB
+```
