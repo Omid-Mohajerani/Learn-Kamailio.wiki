@@ -74,9 +74,10 @@ If you changed the value of DBRWPW in kamctlrc, you must update the value of DBU
 ```
 Adding Subscribers
 To add subscribers (users), you can use the kamctl command:
-
+```
 kamctl add userid password
+```
 Like:
-
+```
 kamctl add omid DFcfs238r4f5
-
+```
