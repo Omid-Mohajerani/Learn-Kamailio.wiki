@@ -81,3 +81,5 @@ Like:
 ```
 kamctl add omid DFcfs238r4f5
 ```
+
+source : https://kamailio.org/docs/tutorials/devel/kamailio-install-guide-deb/
