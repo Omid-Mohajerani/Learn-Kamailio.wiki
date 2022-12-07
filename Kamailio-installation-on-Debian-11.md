@@ -13,3 +13,13 @@ apt update
 apt install default-mysql-server
 apt install kamailio kamailio-mysql-modules
 ```
+
+Check Kamailio Module:
+To check all kamailio Module use this command
+```
+apt search kamailio
+```
+For example to install kamailio websocket:
+```
+apt install kamailio-websocket-modules
+```
