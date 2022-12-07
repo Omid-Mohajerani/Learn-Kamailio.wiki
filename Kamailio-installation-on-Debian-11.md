@@ -72,3 +72,11 @@ If you changed the value of DBRWPW in kamctlrc, you must update the value of DBU
 ```
 #!define DBURL "mysql://kamailio:_NEW_DBRWPW_@localhost/kamailio"
 ```
+Adding Subscribers
+To add subscribers (users), you can use the kamctl command:
+
+kamctl add userid password
+Like:
+
+kamctl add omid DFcfs238r4f5
+
