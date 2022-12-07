@@ -36,6 +36,10 @@ Configuration files are located in /etc/kamailio/ folder.
 ```
 vim /etc/kamailio/kamctlrc
 ```
+Change SIP_DOMAIN to your server IP Address 
+```
+SIP_DOMAIN=45.76.93.47
+```
 Change DB Engine to MYSQL
 ```
  DBENGINE=MYSQL
