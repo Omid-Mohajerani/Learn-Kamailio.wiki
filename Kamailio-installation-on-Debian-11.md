@@ -1,9 +1,10 @@
 ``` 
+wget -O- https://deb.kamailio.org/kamailiodebkey.gpg | sudo apt-key add -
 vim /etc/apt/sources.list
 ```
 ```
-deb     http://deb.kamailio.org/kamailio55 buster main
-deb-src http://deb.kamailio.org/kamailio55 buster main
+deb     http://deb.kamailio.org/kamailio55 bullseye main
+deb-src http://deb.kamailio.org/kamailio55 bullseye main
 ```
 
 ***
