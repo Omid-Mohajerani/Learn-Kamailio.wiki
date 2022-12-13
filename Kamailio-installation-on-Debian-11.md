@@ -13,8 +13,8 @@ Kamailio Installation:
 
 ```
 apt update
-apt install default-mysql-server
-apt install kamailio kamailio-mysql-modules
+apt -y install default-mysql-server
+apt -y install kamailio kamailio-mysql-modules
 ```
 
 
