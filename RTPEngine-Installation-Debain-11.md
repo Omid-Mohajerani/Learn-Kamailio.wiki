@@ -12,3 +12,21 @@ use bellow command to check if all dependencies are installed
 ```
 dpkg-checkbuilddeps
 ```
+```
+dpkg-buildpackage  --no-sign
+```
+```
+cd ../
+
+dpkg -i ngcp-rtpengine-daemon_*.deb ngcp-rtpengine-iptables_*.deb ngcp-rtpengine-kernel-dkms_*.deb 
+```
+```
+vim /etc/rtpengine/rtpengine.conf
+```
+Uncomment the interface line and set the IP to the IP we’ll be listening on
+
+Start rtpengine
+```
+/etc/init.d/ngcp-rtpengine-daemon start
+```
+
