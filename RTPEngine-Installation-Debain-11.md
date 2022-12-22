@@ -7,3 +7,8 @@ cd /usr/local/src/
 git clone https://github.com/sipwise/rtpengine.git
 cd rtpengine
 ```
+
+use bellow command to check if all dependencies are installed
+```
+dpkg-checkbuilddeps
+```
