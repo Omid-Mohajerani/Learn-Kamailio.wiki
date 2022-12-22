@@ -9,6 +9,7 @@ Change RTPEngine Port Parameter
 modparam("rtpengine", "rtpengine_sock", "udp:127.0.0.1:2223")
 
 ```
+for calling on the INVITE add in the route[relay] route 
 ```
 route[RELAY]{
    ...
@@ -18,6 +19,8 @@ route[RELAY]{
    ...
 }
 ```
+for the reply  put a conditional in the onreply_route[MANAGE_REPLY] for if it has SDP
+
 ```
 onreply_route[MANAGE_REPLY] {
         xdbg("incoming reply\n");
