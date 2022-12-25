@@ -83,10 +83,14 @@ Like:
 kamctl add omid DFcfs238r4f5
 ```
 
+***
+
 Start Kamailio Service
 ```
 systemctl start kamailio
 ```
+
+***
 
 Check if the sip endpoint is registered using kamcmd (ul stands for user location) 
 
