@@ -98,5 +98,53 @@ Check if the sip endpoint is registered using kamcmd (ul stands for user locatio
 kamcmd ul.dump
 
 ```
+Output sample:
+```json
+{
+	Domains: {
+		Domain: {
+			Domain: location
+			Size: 1024
+			AoRs: {
+				Info: {
+					AoR: user1
+					HashID: 2079352211
+					Contacts: {
+						Contact: {
+							Address: sip:user1@95.90.237.112:3060;transport=UDP;rinstance=7fc89443da2ba7bf
+							Expires: 26
+							Q: -1.000000
+							Call-ID: QWyAGN07aLEr0ljd5FwT7g..
+							CSeq: 5
+							User-Agent: Z 5.5.13 v2.10.18.3
+							Received: [not set]
+							Path: [not set]
+							State: CS_SYNC
+							Flags: 0
+							CFlags: 0
+							Socket: udp:95.179.251.147:5060
+							Methods: 5087
+							Ruid: uloc-63a84790-e7bd-1
+							Instance: [not set]
+							Reg-Id: 0
+							Server-Id: 0
+							Tcpconn-Id: -1
+							Keepalive: 0
+							Last-Keepalive: 1671973038
+							KA-Roundtrip: 0
+							Last-Modified: 1671973038
+						}
+					}
+				}
+			}
+			Stats: {
+				Records: 1
+				Max-Slots: 1
+			}
+		}
+	}
+}
+```
+
 
 source : https://kamailio.org/docs/tutorials/devel/kamailio-install-guide-deb/
