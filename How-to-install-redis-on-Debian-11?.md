@@ -31,3 +31,19 @@ You can use different databases to organize and segregate data within a Redis in
 
 Keep in mind that the database number is just a logical concept in Redis, and does not correspond to a physical file or directory on the server. All data stored in Redis is stored in a single data file or set of files, regardless of which database it belongs to.
 
+***
+
+To create a new database in Redis, you can use the SELECT command followed by the database number you want to create. For example, to create database 1, you can use the following command:
+
+```
+SELECT 1
+```
+This command will switch the Redis CLI to database 1, and any subsequent key-value pairs that you store will be stored in database 1. Note that this command does not actually create a new database, it simply switches to an existing database or creates a new database if it does not exist.
+
+To switch back to database 0 (the default database), you can use the following command:
+
+```
+SELECT 0
+```
+
+
