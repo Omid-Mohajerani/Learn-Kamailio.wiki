@@ -48,5 +48,11 @@ SELECT 0
 ***
 Redis default port is 6379 and by default its listening on 127.0.0.1 interface. To change the settings you can edit /etc/redis/redis.conf
 
+***
 
+IPtables rules to open redis port for a specific IP Address
+
+```
+iptables -A INPUT -s 1.2.3.4 -p tcp --dport 6379 -j ACCEPT
+```
 
