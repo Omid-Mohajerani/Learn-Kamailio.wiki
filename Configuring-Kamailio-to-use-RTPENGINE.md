@@ -33,7 +33,9 @@ onreply_route[MANAGE_REPLY] {
 
 }
 ```
-
-
+Check the status of RTPEngine 
+```
+kamcmd rtpengine.show all
+```
 
 
