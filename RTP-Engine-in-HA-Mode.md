@@ -9,3 +9,13 @@ It's worth noting that the "subscribe-keyspace" command is specific to Redis and
 view sessions 
 
 ./rtpengine-ctl list sessions all
+
+if you got following error
+```
+Can't locate Config/Tiny.pm in @INC (you may need to install the Config::Tiny module) (@INC contains: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.32.1 /usr/local/share/perl/5.32.1 /usr/lib/x86_64-linux-gnu/perl5/5.32 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.32 /usr/share/perl/5.32 /usr/local/lib/site_perl) at ./rtpengine-ctl line 8.
+```
+Install Config::Tiny module perl module using following command
+```
+cpan
+install Config::Tiny 
+```
