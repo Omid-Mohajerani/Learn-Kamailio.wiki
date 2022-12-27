@@ -45,5 +45,8 @@ To switch back to database 0 (the default database), you can use the following c
 ```
 SELECT 0
 ```
+***
+Redis default port is 6379 and by default its listening on 127.0.0.1 interface. To change the settings you can edit /etc/redis/redis.conf
+
 
 
