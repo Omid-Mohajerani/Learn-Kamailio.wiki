@@ -7,11 +7,13 @@ Kamailio configuration
 ```
 route[RELAY] {
 
- if ($rU=="user1") {
+   if (has_body("application/sdp")) {
+       if ($rU=="user1") {
                 rtpengine_manage("codec-transcode-PCMU");
        }
+       else {
        rtpengine_manage("codec-transcode-opus");
-   }
+       }
 
 ...
 
