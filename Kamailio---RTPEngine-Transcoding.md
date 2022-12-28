@@ -5,6 +5,19 @@ RTPengine can be configured to perform transcoding, which involves converting di
 Kamailio configuration 
 
 ```
+loadmodule "rtpengine.so"
+```
+
+***
+
+```
+modparam("rtpengine", "rtpengine_sock", "udp:95.179.251.147:2223")
+```
+
+***
+
+
+```
 route[RELAY] {
 
    if (has_body("application/sdp")) {
@@ -20,6 +33,8 @@ route[RELAY] {
 }
 ```
 
+***
+
 
 ```
 onreply_route[MANAGE_REPLY] {
@@ -32,10 +47,14 @@ onreply_route[MANAGE_REPLY] {
 }
 ```
 
+***
+
 **user1 calls user2**
 
 ![Kamailio RTPEngine Transcoding](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/RTPEngine_Kamailio_Transcoding.png?raw=true)
 
+
+***
 
 **user2 calls user1**
 
