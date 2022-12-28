@@ -5,6 +5,14 @@ RTPengine can be configured to perform transcoding, which involves converting di
 Kamailio configuration 
 
 ```
+#!define WITH_NAT
+#!define WITH_RTPENGINE
+```
+
+***
+
+
+```
 loadmodule "rtpengine.so"
 ```
 
