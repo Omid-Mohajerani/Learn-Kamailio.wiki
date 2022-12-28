@@ -30,8 +30,11 @@ onreply_route[MANAGE_REPLY] {
 }
 ```
 
+**user1 calls user2**
 
 ![Kamailio RTPEngine Transcoding](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/RTPEngine_Kamailio_Transcoding.png?raw=true)
 
 
+**user2 calls user1**
 
+![](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/RTPEngine_Kamailio_OPUS_to_G711ULAW.png?raw=true)
