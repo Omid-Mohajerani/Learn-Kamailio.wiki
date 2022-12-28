@@ -19,5 +19,17 @@ route[RELAY] {
 ```
 
 
+```
+onreply_route[MANAGE_REPLY] {
+       
+       if (has_body("application/sdp")) {
+                rtpengine_manage("codec-transcode-opus");
+        }
+
+...
+}
+```
+
+
 
 
