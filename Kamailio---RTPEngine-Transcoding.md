@@ -11,7 +11,7 @@ loadmodule "rtpengine.so"
 ***
 
 ```
-modparam("rtpengine", "rtpengine_sock", "udp:95.179.251.147:2223")
+modparam("rtpengine", "rtpengine_sock", "udp:127.0.0.1:2223")
 ```
 
 ***
