@@ -1,3 +1,23 @@
 RTPengine can be configured to perform transcoding, which involves converting digital audio and video files from one format to another in real-time as they are being transmitted over the network. This can be useful in situations where the devices on either end of the connection do not support the same codecs or where the network conditions require the use of a different codec to ensure the best possible quality of service. 
 
 ![RTPEngine Transcoding ](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/RTPEngine_Transcoding.png?raw=true)
+
+Kamailio configuration 
+
+```
+route[RELAY] {
+
+ if ($rU=="user1") {
+                rtpengine_manage("codec-transcode-PCMU");
+       }
+       rtpengine_manage("codec-transcode-opus");
+   }
+
+...
+
+}
+```
+
+
+
+
