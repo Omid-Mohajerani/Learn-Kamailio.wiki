@@ -44,7 +44,7 @@ for web
 iptables -I INPUT -p tcp --dport 9080 -j ACCEPT
 ```
 
-for Hep
+for Hep (Just give access to Kamailio Server) 
 ```
-iptables -I INPUT -p tcp --dport 9060 -j ACCEPT
+iptables -I INPUT -p tcp -s 95.179.251.147 --dport 9060 -j ACCEPT
 ```
