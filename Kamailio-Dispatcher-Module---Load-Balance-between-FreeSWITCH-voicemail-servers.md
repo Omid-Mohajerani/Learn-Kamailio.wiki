@@ -1,4 +1,10 @@
 ## Kamailio Dispatcher Module:
 The Dispatcher module in Kamailio offers SIP load balancer functionality and it can be used as a SIP traffic dispatcher. One of the most common use cases for dispatcher module is to load balance traffic between media servers such Asterisk or FreeSWITCH to implement High Available and Scalable Voice over IP solutions.
 
+In order to understand this module I prepared a lab which Im using FreeSWITCH Servers as voice mail application servers. 
+
 ![Kamailio Dispatcher Module - Load Balance between FreeSWITCH Voicemail Servers](https://raw.githubusercontent.com/Omid-Mohajerani/Learn-Kamailio/main/screenshots/Kamailio_Dispatcher-Module.png)
+
+![image](https://user-images.githubusercontent.com/5101364/212543689-faaf2acb-4cf9-4c07-8fc1-1d28d8c66cf6.png)
+
+Using Kamailio Dispatcher module we can load balance sip traffic to multiple FreeSWITCH servers. With this implementation even if 2 of FreeSWITCH servers goes down users still will be able to reach their voicemails .Also if we want to add more voicemail servers we can do it without any downtime . 
