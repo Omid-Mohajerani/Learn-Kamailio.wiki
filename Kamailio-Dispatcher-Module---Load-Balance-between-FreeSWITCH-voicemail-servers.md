@@ -23,3 +23,9 @@ Install Kamailio
 ```
 apt install kamailio
 ```
+Verify the installed Kamailio version
+```
+dpkg --list | grep kamailio
+```
+
+![verify installed kamailio version on debian 11](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/Kamailio_Dispatcher_modiule_01_kamailio-version.png?raw=true)
