@@ -134,9 +134,9 @@ route[TOVOICEMAIL] {
 
 |       parameter                   |     Values                                                                | 
 |:---------------------------------|:----------------------------------------------------------------------------| 
-|“0” | hash over callid |
+|0 | hash over callid |
 
-|“1” | hash over from URI.|
+|1 | hash over from URI.|
 
 |“2” | hash over to URI.|
 
