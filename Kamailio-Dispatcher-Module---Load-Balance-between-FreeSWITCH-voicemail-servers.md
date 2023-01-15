@@ -76,3 +76,17 @@ modparam("dispatcher", "flags", 2)
 | force_dst (int)                  | If set to 1, force overwriting of destination address (outbound proxy) when that is already set. |
 | flags (int)                      | Various flags that affect dispatcher's behaviour. The flags are defined as a bit mask on an integer value. If flag 2 is set, then failover support is enabled. The functions exported by the module will store the rest of addresses from the destination set in the AVP, and use these AVPs to contact next address if the current-tried destination fails.|
 
+### Set dispatcher list 
+```
+#
+# dispatcher destination sets (groups)
+#
+
+# line format
+# setid(int) destination(sip uri) flags(int,opt) priority(int,opt) attributes(str,opt)
+
+# proxies
+2 sip:127.0.0.1:5080;transport=tcp 0 10 class=4;prefix=448;strip=2
+2 sip:127.0.0.1:5082;px=vx 0 5 duid=abc;socket=udp:192.168.0.125:5060;pipe=p10
+
+```
