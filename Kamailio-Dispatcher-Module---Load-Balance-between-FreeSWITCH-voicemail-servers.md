@@ -93,5 +93,7 @@ modparam("dispatcher", "flags", 2)
 1 sip:fs02.omid.blog:5060
 1 sip:fs03.omid.blog:5060
 
-
 ```
+
+***
+### Step 4 - Dispatch SIP traffic between FreeSWITCH Voicemail servers
