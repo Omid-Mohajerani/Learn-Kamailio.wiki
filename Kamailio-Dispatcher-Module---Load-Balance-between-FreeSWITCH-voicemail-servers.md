@@ -133,25 +133,15 @@ route[TOVOICEMAIL] {
 1 in ds_select_dst("1","4") mean choose from one of destination in group 1 ( in dispatcher.list) and 4 means use round robin algorithm. Here is the list of algorithms that can be used.
 
 |       parameter                   |     Values                                                                | 
-|:---------------------------------|:----------------------------------------------------------------------------| 
+|:---------------------------------:|:----------------------------------------------------------------------------| 
 |0 | hash over callid |
-
 |1 | hash over from URI.|
-
-|“2” | hash over to URI.|
-
-|“3” | hash over request-URI.|
-
-|“4” | round-robin (next destination).|
-
-|“5” | hash over authorization-username (Proxy-Authorization or "normal" authorization). If no username is found, round robin is used.|
-
-|“6” | random destination (using rand()).|
-
-|“7” | hash over the content of PVs string. Note: This works only when the parameter hash_pvar is set.|
-
-|“8” | select destination sorted by priority attribute value (serial forking ordered by priority).|
-
-|“9” | use weight based load distribution. You have to set the attribute 'weight' per each address in destination set.|
-
-|“10” | use call load distribution. You have to set the attribute 'duid' (as an unique string id) per each address in destination set. Also, you must set parameters 'dstid_avp' and 'ds_hash_size'|
+|2 | hash over to URI.|
+|3 | hash over request-URI.|
+|4 | round-robin (next destination).|
+|5 | hash over authorization-username (Proxy-Authorization or "normal" authorization). If no username is found, round robin is used.|
+|6 | random destination (using rand()).|
+|7 | hash over the content of PVs string. Note: This works only when the parameter hash_pvar is set.|
+|8 | select destination sorted by priority attribute value (serial forking ordered by priority).|
+|9 | use weight based load distribution. You have to set the attribute 'weight' per each address in destination set.|
+|10 | use call load distribution. You have to set the attribute 'duid' (as an unique string id) per each address in destination set. Also, you must set parameters 'dstid_avp' and 'ds_hash_size'|
