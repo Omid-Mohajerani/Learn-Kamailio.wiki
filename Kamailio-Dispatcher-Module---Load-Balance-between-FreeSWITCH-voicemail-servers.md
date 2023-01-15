@@ -97,3 +97,36 @@ modparam("dispatcher", "flags", 2)
 
 ***
 ## Step 4 - Dispatch SIP traffic between FreeSWITCH Voicemail servers
+
+Change TOVOICEMAIL route to send traffic to any of 3 FreeSWITCH Servers in group number 1 using ds_select_dst("1","4");
+
+```
+route[TOVOICEMAIL] {
+#!ifdef WITH_VOICEMAIL
+        if(!is_method("INVITE|SUBSCRIBE")) return;
+
+        # check if VoiceMail server IP is defined
+        if (strempty($sel(cfg_get.voicemail.srv_ip))) {
+                xlog("SCRIPT: VoiceMail routing enabled but IP not defined\n");
+                return;
+        }
+        if(is_method("INVITE")) {
+                if($avp(oexten)==$null) return;
+
+                $ru = "sip:" + $avp(oexten) + "@" + $sel(cfg_get.voicemail.srv_ip)
+                                + ":" + $sel(cfg_get.voicemail.srv_port);
+                ds_select_dst("1","4");
+        } else {
+                if($rU==$null) return;
+
+                $ru = "sip:" + $rU + "@" + $sel(cfg_get.voicemail.srv_ip)
+                                + ":" + $sel(cfg_get.voicemail.srv_port);
+                ds_select_dst("1","4");
+        }
+        route(RELAY);
+        exit;
+#!endif
+
+        return;
+}
+```
