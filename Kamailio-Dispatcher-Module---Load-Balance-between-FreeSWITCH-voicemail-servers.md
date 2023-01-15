@@ -38,7 +38,7 @@ ps -aux | grep kamailio
 
 ***
 
-## VoiceMail configuration 
+## Step2: VoiceMail configuration 
 
 ### VoiceMail routing Configuration in Kamailio:
 
@@ -50,6 +50,6 @@ You also need to enable password less authentication in FreeSWITCH. You can refe
 
 ### Test voicemail routing 
 
-In order to test if voicemail routing works you just need to register 2 SIP Softphones in Kamailio and exit one softphone and make a call. Default Kamailio configuration accept does not challenge sip authentication. You can register 2 softphones with any username and password. Just remember to open port 5060 to your source IP address in your firewall. 
+In order to test if voicemail routing works you just need to register 2 SIP Soft phones in Kamailio, quite one soft phone and make a call. Default Kamailio configuration accept does not challenge sip authentication. You can register  with any username and password. Just remember to open port 5060 to your source IP address in your firewall. 
 
 
