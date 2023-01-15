@@ -70,7 +70,7 @@ modparam("dispatcher", "force_dst", 1)
 modparam("dispatcher", "flags", 2)
 ```
 
-|       Command                    |     Meaning.                                                                | 
+|       parameter                   |     Values                                                                | 
 |:---------------------------------|:----------------------------------------------------------------------------| 
 | list_file (string)               |  Path to the file with destination sets.                                    |
 | force_dst (int)                  | If set to 1, force overwriting of destination address (outbound proxy) when that is already set. |
