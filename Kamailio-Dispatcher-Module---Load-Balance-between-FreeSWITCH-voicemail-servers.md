@@ -86,7 +86,12 @@ modparam("dispatcher", "flags", 2)
 # setid(int) destination(sip uri) flags(int,opt) priority(int,opt) attributes(str,opt)
 
 # proxies
-2 sip:127.0.0.1:5080;transport=tcp 0 10 class=4;prefix=448;strip=2
-2 sip:127.0.0.1:5082;px=vx 0 5 duid=abc;socket=udp:192.168.0.125:5060;pipe=p10
+# 2 sip:127.0.0.1:5080;transport=tcp 0 10 class=4;prefix=448;strip=2
+# 2 sip:127.0.0.1:5082;px=vx 0 5 duid=abc;socket=udp:192.168.0.125:5060;pipe=p10
+
+1 sip:fs01.omid.blog:5060
+1 sip:fs02.omid.blog:5060
+1 sip:fs03.omid.blog:5060
+
 
 ```
