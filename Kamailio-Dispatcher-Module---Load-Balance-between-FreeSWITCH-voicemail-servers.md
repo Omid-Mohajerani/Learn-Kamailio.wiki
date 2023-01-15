@@ -7,5 +7,5 @@ In order to understand this module I prepared a lab which Im using FreeSWITCH Se
 
 ![image](https://user-images.githubusercontent.com/5101364/212543689-faaf2acb-4cf9-4c07-8fc1-1d28d8c66cf6.png)
 
+Using Kamailio Dispatcher module we can load balance sip traffic to multiple FreeSWITCH servers. With this implementation even if 2 of FreeSWITCH servers goes down users still will be able to reach their voicemails .Also if we want to add more voicemail servers we can do it without any downtime.
 
-Using Kamailio Dispatcher module we can load balance sip traffic to multiple FreeSWITCH servers. With this implementation even if 2 of FreeSWITCH servers goes down users still will be able to reach their voicemails .Also if we want to add more voicemail servers we can do it without any downtime . 
