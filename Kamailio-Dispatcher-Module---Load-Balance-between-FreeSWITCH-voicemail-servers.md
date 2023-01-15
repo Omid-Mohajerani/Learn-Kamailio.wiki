@@ -19,13 +19,19 @@ echo "deb http://deb.kamailio.org/kamailio56 bullseye main" >> /etc/apt/sources.
 echo "deb-src http://deb.kamailio.org/kamailio56 bullseye main" >> /etc/apt/sources.list
 apt update
 ```
-Install Kamailio
+### Install Kamailio
 ```
 apt install kamailio
 ```
-Verify the installed Kamailio version
+### Verify the installed Kamailio version
 ```
 dpkg --list | grep kamailio
 ```
 
 ![verify installed kamailio version on debian 11](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/Kamailio_Dispatcher_modiule_01_kamailio-version.png?raw=true)
+
+### Verify if Kamailio process is running
+```
+ps -aux | grep kamailio
+```
+![Check if Kamailio process is running](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/Kamailio_Dispatcher_modiule_02-kamailio-process.png?raw=true)
