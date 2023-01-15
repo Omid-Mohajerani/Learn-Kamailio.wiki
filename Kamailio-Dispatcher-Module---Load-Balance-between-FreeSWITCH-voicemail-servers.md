@@ -11,9 +11,13 @@ Using Kamailio Dispatcher module we can load balance sip traffic to multiple Fre
 
 ## Step 1 - Kamailio Installation on Debian 11
 
-Add kamailio repo to be able to install latest stable version 
+### Add Kamailio repo to be able to install latest stable version 
 
+```
+echo "deb http://deb.kamailio.org/kamailio56 bullseye main" >> etc/apt/sources.list
+echo "deb-src http://deb.kamailio.org/kamailio56 bullseye main"
+```
+Install Kamailio
 ```
 apt install kamailio
 ```
-
