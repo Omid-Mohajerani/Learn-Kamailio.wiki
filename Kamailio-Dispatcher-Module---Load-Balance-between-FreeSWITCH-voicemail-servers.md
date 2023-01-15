@@ -45,3 +45,7 @@ Default Kamailio configuration (/etc/kamailio/kamailio.cfg) accept does not chal
 Default Kamailio configuration also provides easy configuration of routing voicemail to voicemail servers.
 
 ![Kamailio - Enable Voicemail](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/Kamailio_Dispatcher_modiule_03-Kamailio_VoiceMail_Configuration.png?raw=true)
+
+You also need to enable password less authentication in FreeSWITCH. You can refer to this post on FreeSWITCH configuration : https://github.com/Omid-Mohajerani/Learn-Kamailio/wiki/Configuring-Kamailio-to-use-FreeSWITCH-as-Voicemail-Server
+
+
