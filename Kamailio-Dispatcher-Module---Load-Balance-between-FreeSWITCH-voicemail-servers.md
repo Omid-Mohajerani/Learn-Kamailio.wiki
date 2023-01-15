@@ -96,4 +96,4 @@ modparam("dispatcher", "flags", 2)
 ```
 
 ***
-### Step 4 - Dispatch SIP traffic between FreeSWITCH Voicemail servers
+## Step 4 - Dispatch SIP traffic between FreeSWITCH Voicemail servers
