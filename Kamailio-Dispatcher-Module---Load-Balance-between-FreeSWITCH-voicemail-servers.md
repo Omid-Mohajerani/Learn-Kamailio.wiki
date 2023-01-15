@@ -131,9 +131,3 @@ route[TOVOICEMAIL] {
 }
 ```
 
-+ C +
-- O -
-! L !
-@@ O @@
-# R #
-S
