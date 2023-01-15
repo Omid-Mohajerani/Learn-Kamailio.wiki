@@ -14,6 +14,7 @@ Using Kamailio Dispatcher module we can load balance sip traffic to multiple Fre
 ### Add Kamailio repo to be able to install latest stable version 
 
 ```
+wget -O- https://deb.kamailio.org/kamailiodebkey.gpg | sudo apt-key add -
 echo "deb http://deb.kamailio.org/kamailio56 bullseye main" >> /etc/apt/sources.list
 echo "deb-src http://deb.kamailio.org/kamailio56 bullseye main" >> /etc/apt/sources.list
 apt update
