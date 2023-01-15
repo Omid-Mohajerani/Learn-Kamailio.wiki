@@ -42,5 +42,6 @@ ps -aux | grep kamailio
 
 Default Kamailio configuration (/etc/kamailio/kamailio.cfg) accept does not challenge sip authentication. You can register 2 softphones with any username and password. Just remember to open port 5060 to your source IP address in your firewall. 
 
-Default Kamailio configuration also provides easy configuration of routing voicemail to voicemail servers 
+Default Kamailio configuration also provides easy configuration of routing voicemail to voicemail servers.
+
 ![Kamailio - Enable Voicemail](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/Kamailio_Dispatcher_modiule_03-Kamailio_VoiceMail_Configuration.png?raw=true)
