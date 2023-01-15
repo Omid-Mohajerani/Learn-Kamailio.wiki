@@ -115,14 +115,13 @@ route[TOVOICEMAIL] {
 
                 $ru = "sip:" + $avp(oexten) + "@" + $sel(cfg_get.voicemail.srv_ip)
                                 + ":" + $sel(cfg_get.voicemail.srv_port);
-                ds_select_dst("1","4");
+                **ds_select_dst("1","4");**
         } else {
                 if($rU==$null) return;
 
                 $ru = "sip:" + $rU + "@" + $sel(cfg_get.voicemail.srv_ip)
                                 + ":" + $sel(cfg_get.voicemail.srv_port);
-                ds_select_dst("1","4");
-                $${\color{red}Red}$$
+                **ds_select_dst("1","4");**
         }
         route(RELAY);
         exit;
