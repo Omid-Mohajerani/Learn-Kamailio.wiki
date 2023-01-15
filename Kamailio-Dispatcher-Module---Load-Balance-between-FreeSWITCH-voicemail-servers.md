@@ -64,9 +64,12 @@ add loadmodule "dispatcher.so" after loadmodule "counters.so" in /etc/kamailio/k
 add configurations after loadmodule "dispatcher.so"
 
 ```
-#dispatcher
+# Dispatcher module parameters 
 modparam("dispatcher", "list_file", "/etc/kamailio/dispatcher.list")
 modparam("dispatcher", "force_dst", 1)
 modparam("dispatcher", "flags", 2)
 ```
+list_file (string) -  Path to the file with destination sets 
+force_dst (int) - If set to 1, force overwriting of destination address (outbound proxy) when that is already set.
+flags (int) - Various flags that affect dispatcher's behaviour. The flags are defined as a bit mask on an integer value.
 
