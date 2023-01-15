@@ -40,12 +40,16 @@ ps -aux | grep kamailio
 
 ## VoiceMail configuration 
 
-Default Kamailio configuration (/etc/kamailio/kamailio.cfg) accept does not challenge sip authentication. You can register 2 softphones with any username and password. Just remember to open port 5060 to your source IP address in your firewall. 
+### VoiceMail routing Configuration in Kamailio:
 
-Default Kamailio configuration also provides easy configuration of routing voicemail to voicemail servers.
+Default Kamailio configuration (/etc/kamailio/kamailio.cfg) also provides easy configuration of routing voicemail to voicemail servers.
 
 ![Kamailio - Enable Voicemail](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/Kamailio_Dispatcher_modiule_03-Kamailio_VoiceMail_Configuration.png?raw=true)
 
 You also need to enable password less authentication in FreeSWITCH. You can refer to this post on FreeSWITCH configuration : https://github.com/Omid-Mohajerani/Learn-Kamailio/wiki/Configuring-Kamailio-to-use-FreeSWITCH-as-Voicemail-Server
+
+### Test voicemail routing 
+
+In order to test if voicemail routing works you just need to register 2 SIP Softphones in Kamailio and exit one softphone and make a call. Default Kamailio configuration accept does not challenge sip authentication. You can register 2 softphones with any username and password. Just remember to open port 5060 to your source IP address in your firewall. 
 
 
