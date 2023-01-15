@@ -7,3 +7,13 @@ In order to understand this module I prepared a lab which Im using FreeSWITCH Se
 
 Using Kamailio Dispatcher module we can load balance sip traffic to multiple FreeSWITCH servers. With this implementation even if 2 of FreeSWITCH servers goes down users still will be able to reach their voicemails. Also if we want to add more voicemail servers we can do it without any downtime.
 
+***
+
+## Step 1 - Kamailio Installation on Debian 11
+
+Add kamailio repo to be able to install latest stable version 
+
+```
+apt install kamailio
+```
+
