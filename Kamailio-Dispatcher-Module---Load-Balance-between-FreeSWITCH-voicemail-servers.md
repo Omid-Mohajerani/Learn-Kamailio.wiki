@@ -40,6 +40,8 @@ ps -aux | grep kamailio
 
 ## Step2: VoiceMail configuration 
 
+This step is not needed in dispatcher configuration but I want you to know how voicemail to 1 FreeSWITCH works first and then we jump into Dispatcher configuration to load balance between Different voicemail Servers. 
+
 ### VoiceMail routing Configuration in Kamailio:
 
 Default Kamailio configuration (/etc/kamailio/kamailio.cfg) also provides easy configuration of routing voicemail to voicemail servers.
