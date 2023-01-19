@@ -52,7 +52,14 @@ You also need to enable password less authentication in FreeSWITCH. You can refe
 
 ### Test voicemail routing 
 
-In order to test if voicemail routing works you just need to register 2 SIP Soft phones in Kamailio, quite one soft phone and make a call. Default Kamailio configuration accept does not challenge sip authentication. You can register  with any username and password. Just remember to open port 5060 to your source IP address in your firewall. 
+In order to test if voicemail routing works you just need to register 2 SIP Soft phones in Kamailio, make one of them busy and make a call. In Zoiper you can choose "On the Phone" status to make the phone busy. 
+
+![](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/Kamailio_Dispatcher_module_05_ZoiperStatus.png?raw=true)
+
+![](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/Kamailio_Dispatcher_module_06_ZoiperOnethePho_ne.png?raw=true)
+
+
+Default Kamailio configuration accept does not challenge sip authentication. You can register  with any username and password. Just remember to open port 5060 to your source IP address in your firewall. 
 ***
 ## Step 3 - Dispatcher Module Configuration in Kamailio 
 ### Load dispatcher module
