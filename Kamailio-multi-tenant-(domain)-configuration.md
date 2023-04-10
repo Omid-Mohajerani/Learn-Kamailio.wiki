@@ -72,4 +72,19 @@ That will set the MULTIDOMAIN variable value to 1
 #!define MULTIDOMAIN 0
 #!endif
 ```
+It will load the domain module
+```
+#!ifdef WITH_MULTIDOMAIN
+loadmodule "domain.so"
+#!endif
+```
+It will set the domain parameters such as db_url
+# ----- domain params -----
+#!ifdef WITH_MULTIDOMAIN
+modparam("domain", "db_url", DBURL)
+/* register callback to match myself condition with domains list */
+modparam("domain", "register_myself", 1)
+#!endif
+
+
 
