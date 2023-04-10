@@ -33,6 +33,6 @@ In order to configure our domains we need to edit kamailio.cfg file and add our 
 ```
 and restart our kamailio service
 
-```
+```console
 systemctl restart kamailio
 ```
