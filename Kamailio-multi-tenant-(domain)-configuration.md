@@ -37,3 +37,11 @@ and restart our kamailio service
 systemctl restart kamailio
 ```
 ## Method 2: Domain Module
+
+In order to enable Multi domain configuration using domain.so module we need to connect our kamailio to database. If you have installed the kamailio using my guide here : https://github.com/Omid-Mohajerani/Learn-Kamailio/wiki/Kamailio-installation-on-Debian-11 you have already installed your kamailio with MYSQL db support and User authentication with db. During the installation Kamailio domain table is also created.
+
+![](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/Kamailio_Multidomain_04.png?raw=true)
+
+
+
+To enable the multi domain in default configuration 
