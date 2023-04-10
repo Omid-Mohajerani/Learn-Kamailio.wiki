@@ -88,4 +88,15 @@ modparam("domain", "register_myself", 1)
 #!endif
 ```
 
+To add a new domain we can insert directly into db or use kamctl command
+
+```
+kamctl domain add companyC.omid.blog
+kamctl domain reload
+kamctl domain show
+
+
+![](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/Kamailio_Multidomain_07.png?raw=true)
+
+
 
