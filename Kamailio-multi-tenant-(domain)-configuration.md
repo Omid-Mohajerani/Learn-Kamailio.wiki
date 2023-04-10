@@ -61,3 +61,15 @@ To enable the multi domain in default configuration you just need to add
 in your configuration file
 
 ![](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/Kamailio_Multidomain_06.png?raw=true)
+
+That will set the MULTIDOMAIN variable value to 1 
+
+```
+#!ifdef WITH_MULTIDOMAIN
+# - the value for 'use_domain' parameters
+#!define MULTIDOMAIN 1
+#!else
+#!define MULTIDOMAIN 0
+#!endif
+```
+
