@@ -36,3 +36,4 @@ and restart our kamailio service
 ```console
 systemctl restart kamailio
 ```
+## Method 2: Domain Module
