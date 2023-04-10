@@ -42,6 +42,16 @@ In order to enable Multi domain configuration using domain.so module we need to 
 
 ![](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/Kamailio_Multidomain_04.png?raw=true)
 
+```sql
+ CREATE TABLE `domain` (
+  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `domain` varchar(64) NOT NULL,
+  `did` varchar(64) DEFAULT NULL,
+  `last_modified` datetime NOT NULL DEFAULT '2000-01-01 00:00:01',
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `domain_idx` (`domain`)
+) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci
+```
 
 
 To enable the multi domain in default configuration 
