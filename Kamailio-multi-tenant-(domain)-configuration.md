@@ -79,12 +79,13 @@ loadmodule "domain.so"
 #!endif
 ```
 It will set the domain parameters such as db_url
+```
 # ----- domain params -----
 #!ifdef WITH_MULTIDOMAIN
 modparam("domain", "db_url", DBURL)
 /* register callback to match myself condition with domains list */
 modparam("domain", "register_myself", 1)
 #!endif
-
+```
 
 
