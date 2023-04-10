@@ -15,5 +15,24 @@ In the context of our example, I am looking to provide services to both Company 
 
 Multi tenant functionality can be provided in 2 ways . Statically in config by using aliases .. Or a more dynamic way by using a domain module that can read domains from a database such as mysql or postgresql.
 
- 
+## Method 1: alias in kamailio.cfg
 
+with alias keyword in kamailio configuration you can define multiple domains for your kamailio. It will be the preferred method for small installation that you may not have so many domains. It has two downside . 
+* You need to restart your kamailio everytime you want to change or add a new domain
+* Its not very easy to to add or edit if you want to have web panel or some sort of API for managing the domains 
+
+![](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/Kamailio_Multidomain_03.png?raw=true)
+
+In order to configure our domains we need to edit kamailio.cfg file and add our domains 
+
+```
+/* add local domain aliases - it can be set many times */
+# alias="sip.mydomain.com"
+ alias="companyA.omid.blog"
+ alias="companyB.omid.blog"
+```
+and restart our kamailio service
+
+```
+systemctl restart kamailio
+```
