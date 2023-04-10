@@ -97,5 +97,11 @@ kamctl domain show
 ```
 ![](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/Kamailio_Multidomain_07.png?raw=true)
 
+Also its very important to know that now that you have multi-domain configured you need to specify the domain name when you are adding or deleting a user. 
+
+```
+kamctl add myuser@companyC.omid.blog Mypass
+```
+![](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/Kamailio_Multidomain_08.png?raw=true)
 
 
