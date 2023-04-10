@@ -54,4 +54,10 @@ In order to enable Multi domain configuration using domain.so module we need to 
 ```
 
 
-To enable the multi domain in default configuration 
+To enable the multi domain in default configuration you just need to add 
+```
+#!define WITH_MULTIDOMAIN
+```
+in your configuration file
+
+![](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/Kamailio_Multidomain_06.png?raw=true)
