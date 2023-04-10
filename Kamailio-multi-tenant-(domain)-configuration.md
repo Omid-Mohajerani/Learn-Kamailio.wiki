@@ -1,5 +1,5 @@
 By default, Kamailio employs the user portion of the SIP Address for authentication purposes or to locate the contact header.
-This default  configuration restricts its functionality to a single domain,For example here  Alice at CompanyA.omid.blog can register and call to  Bob@companyA.omid.blog
+This default  configuration restricts its functionality to a single domain,For example here  Alice at CompanyA.omid.blog can register and call to Bob at companyA.omid.blog  
 
 ![Kamailio MultiDomain Configuration ](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/Kamailio_Multidomain_01.png?raw=true)
 
