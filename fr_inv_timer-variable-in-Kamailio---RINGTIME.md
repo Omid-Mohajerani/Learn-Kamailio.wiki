@@ -1,0 +1,6 @@
+With fr_inv_timer  we can set "invite retransmission timeout after 1xx" in Kamailio. Its a tm module parameter , so It will work if you are using tm module. 
+
+```
+modparam("tm", "fr_inv_timer", 15000)
+```
+![](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/Kamailio_fr_inv_timer.png?raw=true)
