@@ -26,7 +26,5 @@ apt install kamailio-lua-modules
 Step 2: Load app_lua module 
 edit kamailio configuration file and load app_lua.so in the "Modules Section"
 ```
-vim /etc/kamailio/kamailio.cfg
-
 loadmodule "app_lua.so"
 ```
