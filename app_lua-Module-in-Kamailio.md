@@ -1,4 +1,4 @@
-## app_lua Module
+## app_lua module introduction
 Kamailio, SIP server, offers a vast array of modules to extend its functionality. App_lua  modiule is one of them . It offers a simple yet flexible syntax, allowing you to use the vast ecosystem of Lua libraries and tools to extend Kamailio's capabilities even further
 
 App_lua enables you to execute Lua scripts within Kamailio, opening up a world of possibilities for handling SIP traffic, manipulating headers and bodies, and even integrating with external systems.
