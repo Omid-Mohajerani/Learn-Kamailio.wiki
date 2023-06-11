@@ -16,6 +16,6 @@ In this article, I will show you how to leverage the power of Lua scripting to c
 
 I have prepared a practical sample here that Kamailio Server ask my application Server where to route traffic based on the source ip address . The destination can be SIP gateway, A voicemail Server or drop the invite for the blacklisted ip addresses.
 
-
+![app_lua module in Kamailio](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/app_lua.png?raw=true)
 
 
