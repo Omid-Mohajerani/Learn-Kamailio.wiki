@@ -12,7 +12,10 @@ With 'app_lua’ module you can:
 - And so much more!
 
 Imagine a scenario where you want to leverage the intelligence of an external application server to determine the optimal routing destination for your SIP invites.
-I will show you how to leverage the power of Lua scripting to communicate with your application server via web services, making dynamic routing decisions based on real-time data
+In this article, I will show you how to leverage the power of Lua scripting to communicate with your application server via web services, making dynamic routing decisions based on real-time data
 
 I have prepared a practical sample here that Kamailio Server ask my application Server where to route traffic based on the source ip address . The destination can be SIP gateway, A voicemail Server or drop the invite for the blacklisted ip addresses.
+
+
+
 
