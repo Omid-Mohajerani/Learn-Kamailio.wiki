@@ -18,4 +18,7 @@ I have prepared a practical sample here that Kamailio Server ask my application 
 
 ![app_lua module in Kamailio](https://github.com/Omid-Mohajerani/Learn-Kamailio/blob/main/screenshots/app_lua.png?raw=true)
 
-
+Step 1: Installing app_lua Module
+```shell
+apt install kamailio-lua-modules
+```
