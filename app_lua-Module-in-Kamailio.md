@@ -23,7 +23,8 @@ I have prepared a practical sample here that Kamailio Server ask my application 
 ```shell
 apt install kamailio-lua-modules
 ```
-Step 2: Load app_lua module 
+## Step 2: Load app_lua module
+ 
 edit kamailio configuration file and load app_lua.so in the "Modules Section"
 ```
 loadmodule "app_lua.so"
