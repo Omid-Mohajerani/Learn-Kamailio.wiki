@@ -29,3 +29,15 @@ edit kamailio configuration file and load app_lua.so in the "Modules Section"
 ```
 loadmodule "app_lua.so"
 ```
+## Step 3: Define our lua script path 
+you load your lua script using modparam in kamailio.cfg
+
+```
+modparam("app_lua", "load", "/etc/kamailio/scripts/apps.lua")
+```
+Step 4: Lua Script 
+
+```
+mkdir /etc/kamailio/scripts/
+touch /etc/kamailio/scripts/apps.lua
+```
