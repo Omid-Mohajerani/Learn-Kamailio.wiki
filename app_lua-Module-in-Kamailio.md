@@ -77,3 +77,10 @@ function dynamicroute()
 end
 
 ```
+## Step 5: Calling lua script from Kamailio config file 
+```
+if(!lua_run("dynamicroute")){
+    xdbg("SCRIPT: failed to execute dynamicroute Lua Function !!! \n");
+}
+```
+ 
