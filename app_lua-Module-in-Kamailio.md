@@ -46,7 +46,6 @@ touch /etc/kamailio/scripts/apps.lua
 To route based on the webservice answer from application server
 ```
 function dynamicroute()
-        KSR.info( " =====  ACD SYSTEM |----> From URI username (callingNo)       =  " .. KSR.pv.get("$fU"))
         callerid = tostring(KSR.pv.get("fU"))
         url = "http://167.99.246.130:3000/routings?src=" .. callerid
         local http = require("socket.http")
@@ -54,6 +53,7 @@ function dynamicroute()
         local requesrString = url
         local body, code = http.request(requesrString)
         local jsonparse = mylua.decode(body)
+        
         if jsonparse["dst"] == "BUSY" then
                 KSR.sl.sl_send_reply("486", " Busy Here ")
                 KSR.info( " =====  WebService Response: BUSY so we reply 486 Busy Here")
