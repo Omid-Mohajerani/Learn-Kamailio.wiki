@@ -97,11 +97,9 @@ systemctl restart kamailio
 ```
 
 ***
-## 
+## kamcmd app_lua.api_list
 To list all the lua functions you can use following command. You need to load a module so that you can have the exported function. for example here I have loaded the dispatcher module so I have related functions to dispatcher.
 
-```
-kamcmd app_lua.api_list
 ```
 {
 	msize: 493
