@@ -41,3 +41,39 @@ modparam("app_lua", "load", "/etc/kamailio/scripts/apps.lua")
 mkdir /etc/kamailio/scripts/
 touch /etc/kamailio/scripts/apps.lua
 ```
+
+## Sample lua script 
+To route based on the webservice answer from application server
+```
+function dynamicroute()
+        KSR.info( " =====  ACD SYSTEM |----> From URI username (callingNo)       =  " .. KSR.pv.get("$fU"))
+        callerid = tostring(KSR.pv.get("fU"))
+        url = "http://167.99.246.130:3000/routings?src=" .. callerid
+        local http = require("socket.http")
+        local mylua = require 'lunajson'
+        local requesrString = url
+        local body, code = http.request(requesrString)
+        local jsonparse = mylua.decode(body)
+        if jsonparse["dst"] == "BUSY" then
+                KSR.sl.sl_send_reply("486", " Busy Here ")
+                KSR.info( " =====  WebService Response: BUSY so we reply 486 Busy Here")
+                KSR.x.exit()
+        elseif jsonparse["dst"] == "VOICEMAIL" then
+                KSR.info( " =====  WebService Response: VoiceMail so we route to our FreeSWITCH Voicemail Server")
+                ServerName = "voicemail.omid.blog"
+                PortNumber = 5060
+                VM_URI = jsonparse["voicemailnumber"] .. "@" .. ServerName ..":" .. PortNumber
+                KSR.hdr.insert("X-Additonal-callType: "  .. "VOICEMAIL" .. "\r\n");
+                KSR.pv.sets("$du", "sip:" .. VM_URI .. ";transport=udp")
+                KSR.x.exit()
+        elseif jsonparse["dst"] == "PSTN" then
+                KSR.info( " =====  WebService Response: PSTN so we route to our PSTN Gateway")
+                KSR.dispatcher.ds_select_dst("2", "1")
+                KSR.x.exit()
+        else
+                KSR.x.drop()
+
+        end
+end
+
+```
