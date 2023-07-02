@@ -29,6 +29,11 @@ edit kamailio configuration file and load app_lua.so in the "Modules Section"
 ```
 loadmodule "app_lua.so"
 ```
+if you are using any other library in your lua script you should install it as well . For example here I needed lua-socket library 
+```
+apt install lua-socket lua-socket-dev 
+```
+
 ## Step 3: Define our lua script path 
 you load your lua script using modparam in kamailio.cfg
 
@@ -47,7 +52,7 @@ To route based on the webservice answer from application server
 ```
 function dynamicroute()
         callerid = tostring(KSR.pv.get("fU"))
-        url = "http://167.99.246.130:3000/routings?src=" .. callerid
+        url = "https://myappwebservice.omid.blog/routings?src=" .. callerid
         local http = require("socket.http")
         local mylua = require 'lunajson'
         local requesrString = url
