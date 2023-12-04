@@ -1,3 +1,5 @@
+# Kamailio Installation on Debian 12 By apt package manager 
+
 - We are using [Debian 12 on DigitalOcean](https://m.do.co/c/fbdbc4af4eaf) for this setup
 - We are using Kamailio57 
 
@@ -39,4 +41,6 @@ apt install kamailio-websocket-modules
 Configuration files are located in /etc/kamailio/ folder.
 
 
-source: https://kamailio.org/docs/tutorials/devel/kamailio-install-guide-deb/
+***
+# Kamailio Installation from Source Code on Rocky Linux 9 
+
