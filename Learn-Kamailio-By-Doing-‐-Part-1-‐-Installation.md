@@ -65,7 +65,7 @@ make all
 make install
 make config
 ```
-### Step 4: Running Kamailio Services
+### Step 4: Starting Kamailio Services
 ```
 kamailio
 ```
