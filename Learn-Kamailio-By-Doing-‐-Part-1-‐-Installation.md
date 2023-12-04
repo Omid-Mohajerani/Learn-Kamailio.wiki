@@ -37,7 +37,6 @@ apt install kamailio-websocket-modules
 systemctl kamailio start
 ```
 
-
 ***
 ## On Rocky Linux 9 from source code 
 
