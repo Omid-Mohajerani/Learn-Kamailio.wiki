@@ -1,3 +1,5 @@
+### [Related Video Tutorial](https://www.patreon.com/posts/learn-kamailio-1-94086770?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)
+
 ## On Debian 12 By apt package manager 
 
 -  [Debian 12 on DigitalOcean](https://m.do.co/c/fbdbc4af4eaf) 
