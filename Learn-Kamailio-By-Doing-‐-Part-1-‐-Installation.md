@@ -3,7 +3,8 @@
 -  [Debian 12 on DigitalOcean](https://m.do.co/c/fbdbc4af4eaf) 
 -  Kamailio version 57 
 
-### Step 1: Refer to https://deb.kamailio.org/ for getting the repo based on your distro
+### Step 1: Identify the version  
+Refer to https://deb.kamailio.org/ for getting the repo based on your distro
 
 ### Step 2: Add Kamailio Repo
 ``` 
@@ -44,27 +45,27 @@ systemctl kamailio start
 
 
 ***
-# On Rocky Linux 9 from source code 
+## On Rocky Linux 9 from source code 
 
 -  [Rocky Linux 9 on DigitalOcean](https://m.do.co/c/fbdbc4af4eaf) 
 -  Latest stable Kamailio version 
 
-Step 1: Update and Install Prerequisites
+### Step 1: Update and Install Prerequisites
 ```shell
 dnf install git flex bison make autoconf  openssl-devel libxml2-devel pcre-devel gcc gcc-c++```
 ```
-Step 2: Download source code from github
+### Step 2: Download source code from github
 ```shell
 cd /usr/local/src/
 git clone https://github.com/kamailio/kamailio.git
 ```
-Step 3: Compile the code and install 
+### Step 3: Compile the code and install 
 ```shell
 make all 
 make install
 make config
 ```
-Step 4: Running Kamailio Services
+### Step 4: Running Kamailio Services
 ```
 kamailio
 ```
