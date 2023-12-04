@@ -15,18 +15,12 @@ vim /etc/apt/sources.list
 deb     http://deb.kamailio.org/kamailio57 bookworm main
 deb-src http://deb.kamailio.org/kamailio57 bookworm main
 ```
-
-***
-
 ### Step 3: Kamailio Installation
 
 ```
 apt update
 apt -y install kamailio
 ```
-
-
-***
 
 Check Kamailio Module:
 To check all kamailio Module use this command
