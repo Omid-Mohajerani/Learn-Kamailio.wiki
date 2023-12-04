@@ -1,10 +1,11 @@
-# Kamailio Installation on Debian 12 By apt package manager 
+# On Debian 12 By apt package manager 
 
-- We are using [Debian 12 on DigitalOcean](https://m.do.co/c/fbdbc4af4eaf) for this setup
-- We are using Kamailio57 
+-  [Debian 12 on DigitalOcean](https://m.do.co/c/fbdbc4af4eaf) 
+-  Kamailio version 57 
 
-Refer to https://deb.kamailio.org/ for getting the repo based on your distro
+1) Refer to https://deb.kamailio.org/ for getting the repo based on your distro
 
+2)
 ``` 
 wget -O- https://deb.kamailio.org/kamailiodebkey.gpg | sudo apt-key add -
 vim /etc/apt/sources.list
@@ -16,11 +17,11 @@ deb-src http://deb.kamailio.org/kamailio57 bookworm main
 
 ***
 
-Kamailio Installation:
+3) Kamailio Installation:
 
 ```
 apt update
-apt -y install kamailio kamailio-mysql-modules
+apt -y install kamailio
 ```
 
 
@@ -36,11 +37,35 @@ For example to install kamailio websocket:
 apt install kamailio-websocket-modules
 ```
 
+4) Starting the service
+```shell
+systemctl kamailio start
+```
+
+
 ***
+# On Rocky Linux 9 from source code 
 
-Configuration files are located in /etc/kamailio/ folder.
+-  [Rocky Linux 9 on DigitalOcean](https://m.do.co/c/fbdbc4af4eaf) 
+-  Latest stable Kamailio version 
 
-
-***
-# Kamailio Installation from Source Code on Rocky Linux 9 
-
+Step 1: Update and Install Prerequisites
+```shell
+dnf install git flex bison make autoconf  openssl-devel libxml2-devel pcre-devel gcc gcc-c++```
+```
+Step 2: Download source code from github
+```shell
+cd /usr/local/src/
+git clone https://github.com/kamailio/kamailio.git
+```
+Step 3: Compile the code and install 
+```shell
+make all 
+make install
+make config
+```
+Step 4: Running Kamailio Services
+```
+kamailio
+```
+ 
