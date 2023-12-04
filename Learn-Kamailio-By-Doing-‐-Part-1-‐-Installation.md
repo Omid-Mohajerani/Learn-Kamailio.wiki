@@ -1,11 +1,11 @@
-# On Debian 12 By apt package manager 
+## On Debian 12 By apt package manager 
 
 -  [Debian 12 on DigitalOcean](https://m.do.co/c/fbdbc4af4eaf) 
 -  Kamailio version 57 
 
-1) Refer to https://deb.kamailio.org/ for getting the repo based on your distro
+### Step 1: Refer to https://deb.kamailio.org/ for getting the repo based on your distro
 
-2)
+### Step 2: Add Kamailio Repo
 ``` 
 wget -O- https://deb.kamailio.org/kamailiodebkey.gpg | sudo apt-key add -
 vim /etc/apt/sources.list
@@ -17,7 +17,7 @@ deb-src http://deb.kamailio.org/kamailio57 bookworm main
 
 ***
 
-3) Kamailio Installation:
+### Step 3: Kamailio Installation
 
 ```
 apt update
@@ -37,7 +37,7 @@ For example to install kamailio websocket:
 apt install kamailio-websocket-modules
 ```
 
-4) Starting the service
+### Step 4: Starting the service
 ```shell
 systemctl kamailio start
 ```
