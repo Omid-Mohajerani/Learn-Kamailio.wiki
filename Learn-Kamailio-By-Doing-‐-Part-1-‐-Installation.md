@@ -45,7 +45,7 @@ systemctl kamailio start
 
 ### Step 1: Update and Install Prerequisites
 ```shell
-dnf install git flex bison make autoconf  openssl-devel libxml2-devel pcre-devel gcc gcc-c++```
+dnf install git flex bison make autoconf  openssl-devel libxml2-devel pcre-devel gcc gcc-c++
 ```
 ### Step 2: Download source code from github
 ```shell
