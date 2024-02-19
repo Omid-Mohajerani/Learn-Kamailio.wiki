@@ -51,8 +51,13 @@ AllowedIPs=10.200.200.1/32
 PersistentKeepalive=25
 ```
 
+up the interface 
+```
+wg-quick up wg0-client
+```
+
 ## On Server Step 2:
-Use public Key of Client . you can get it by running wg show on the client 
+Use the public Key of the client. you can get it by running wg show on the client 
 
 ```
 wg set wg0 peer zrvCVbuR7LpPZnq253+0froMajstVS/PmdXzJ1fKeC8= allowed-ips 10.200.200.2/32
