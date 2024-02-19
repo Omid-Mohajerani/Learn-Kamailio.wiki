@@ -1,4 +1,4 @@
-## Server:
+## On Server Step 1:
 
 ```
 sudo apt update && sudo apt install wireguard
@@ -30,7 +30,7 @@ wg-quick up wg0
 ```
 
 
-Client
+## On Client
 ```
 sudo apt update && sudo apt install wireguard
 cd /etc/wiregaurd/
@@ -46,8 +46,15 @@ Address = 10.200.200.2/32
 [Peer]
 # This is server public key that you need to use here
 PublicKey=aib41OyjlMi6ztXuG/OuOtLRl56/YYD671icHi2z7AU=
-Endpoint=209.38.232.15:51820
+Endpoint=209.38.232.150:51820
 AllowedIPs=10.200.200.1/32
 PersistentKeepalive=25
+```
+
+## On Server Step 2:
+Use public Key of Client . you can get it by running wg show on the client 
+
+```
+wg set wg0 peer zrvCVbuR7LpPZnq253+0froMajstVS/PmdXzJ1fKeC8= allowed-ips 10.200.200.2/32
 ```
 
