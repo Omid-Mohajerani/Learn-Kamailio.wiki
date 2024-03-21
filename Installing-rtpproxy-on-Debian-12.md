@@ -1,4 +1,4 @@
-'''console
+```console
 apt install build-essential git
 cd /usr/src/
 git clone -b master https://github.com/sippy/rtpproxy.git
