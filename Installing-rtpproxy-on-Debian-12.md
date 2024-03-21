@@ -15,6 +15,6 @@ rtpproxy -F -s udp:localhost:7722 -l  192.168.0.100
 verify if it is running
 ```console
 netstat -na | grep 7722
-netstat -na | grep 7722
+ps -aux | grep rtppr
 ```
 
