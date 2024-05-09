@@ -97,3 +97,18 @@ peer: zrvCVbuR7LpPZnq253+0froMajstVS/PmdXzJ1fKeC8=
   transfer: 15.58 KiB received, 15.22 KiB sent
 ```
 
+## Run it as a service 
+
+On the server 
+```
+wg-quick down wg0
+systemctl enable wg-quick@wg0.service
+systemctl start wg-quick@wg0.service
+```
+On the Client 
+```
+wg-quick down wg0-client
+systemctl enable wg-quick@wg0-client.service
+systemctl start wg-quick@wg0-client.service
+```
+
